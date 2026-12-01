@@ -13,6 +13,12 @@ The objective is to understand sales performance, profitability, customer trends
 - Seaborn
 - Jupyter Notebook
 
+- charts and Graphs
+<img width="1322" height="620" alt="image" src="https://github.com/user-attachments/assets/84341019-1b39-4e85-9380-7890d829d482" />
+
+<img width="986" height="560" alt="image" src="https://github.com/user-attachments/assets/8a91050b-156a-4233-8ba6-4b3597729075" />
+
+
 ## Analysis Performed
 - Data cleaning and preprocessing
 - Monthly sales trend analysis
