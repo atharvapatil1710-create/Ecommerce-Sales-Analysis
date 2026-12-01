@@ -1,2 +1,37 @@
-# Ecommerce-Sales-Analysis
-Exploratory Data Analysis of Superstore Sales using Python
+# Superstore Sales Data Analysis
+
+## Project Overview
+This project performs Exploratory Data Analysis (EDA) on Superstore sales data using Python.
+
+The objective is to understand sales performance, profitability, customer trends, and shipping patterns through data analysis and visualization.
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Analysis Performed
+- Data cleaning and preprocessing
+- Monthly sales trend analysis
+- Category and sub-category analysis
+- Region-wise sales and profit analysis
+- Customer sales analysis
+- Discount vs profit analysis
+- Shipping mode and delivery time analysis
+- Sales and profit comparison
+
+## Key Learnings
+- Data manipulation using Pandas
+- Exploratory Data Analysis (EDA)
+- Data visualization
+- Extracting business insights from datasets
+
+## Dataset
+Sample Superstore Dataset.
+
+## Project Files
+- `ECommerce_Analysis.ipynb` — Jupyter Notebook containing the analysis.
+- `Sample - Superstore.csv` — Dataset used for analysis.
