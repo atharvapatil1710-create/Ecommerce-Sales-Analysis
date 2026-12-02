@@ -1,50 +1,52 @@
-# Superstore Sales Data Analysis
+# Ecommerce Analytics Dashboard
+
+An interactive Ecommerce Analytics Dashboard built using Python, Pandas, Plotly and Streamlit to analyze sales performance and generate meaningful business insights.
+
+## Live Dashboard
+[View Live Dashboard](https://ecommerce-sales-analysis-mb6ed9ycclezemn4fi6nz5.streamlit.app/)
 
 ## Project Overview
-This project performs Exploratory Data Analysis (EDA) on Superstore sales data using Python.
+This project analyzes the Sample Superstore dataset to understand sales, profit, product performance and regional business performance.
 
-The objective is to understand sales performance, profitability, customer trends, and shipping patterns through data analysis and visualization.
+## Features
+- Interactive dashboard with KPI metrics
+- Sales analysis by category
+- Profit analysis by region
+- Monthly sales and profit trends
+- Sales vs profit analysis by sub-category
+- Top 10 products by sales
+- Interactive date, region and category filters
+- Download filtered data as CSV
+- Upload your own CSV dataset
 
-## Tools & Technologies
+## Technologies Used
 - Python
 - Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+- Plotly
+- Streamlit
 
-- charts and Graphs
-<img width="1322" height="620" alt="image" src="https://github.com/user-attachments/assets/84341019-1b39-4e85-9380-7890d829d482" />
+## Key Business Metrics
+- Total Sales
+- Total Profit
+- Profit Margin
+- Total Orders
+- Quantity Sold
 
-<img width="986" height="560" alt="image" src="https://github.com/user-attachments/assets/8a91050b-156a-4233-8ba6-4b3597729075" />
+## How to Run Locally
 
+1. Clone this repository:
+   `git clone https://github.com/atharvapatil1710-create/Ecommerce-Sales-Analysis.git`
 
-## Analysis Performed
-- Data cleaning and preprocessing
-- Monthly sales trend analysis
-- Category and sub-category analysis
-- Region-wise sales and profit analysis
-- Customer sales analysis
-- Discount vs profit analysis
-- Shipping mode and delivery time analysis
-- Sales and profit comparison
+2. Install dependencies:
+   `pip install -r requirements.txt`
 
-## Key Learnings
-- Data manipulation using Pandas
-- Exploratory Data Analysis (EDA)
-- Data visualization
-- Extracting business insights from datasets
+3. Run the application:
+   `streamlit run app.py`
 
 ## Dataset
-Sample Superstore Dataset.
+Sample Superstore dataset containing order details, sales, profit, categories, regions and product information.
 
-## Project Files
-- `ECommerce_Analysis.ipynb` — Jupyter Notebook containing the analysis.
-- `Sample - Superstore.csv` — Dataset used for analysis.
+## Author
+Atharva Patil
 
-- CONCLUSION 
-## View Project Notebook
-
-Explore the complete Jupyter Notebook with Python code, data analysis, visualizations, and outputs.
-
-[Click here to view the complete notebook on Jupyter nbviewer](https://nbviewer.org/github/atharvapatil1710-create/Ecommerce-Sales-Analysis/blob/main/ECommerce_Analysis.ipynb)
+BE Computer Engineering
